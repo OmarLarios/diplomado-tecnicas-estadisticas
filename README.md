@@ -4,8 +4,10 @@ Repositorio que contiene apuntes, ejercicios y tareas desarrollados durante el m
 
 ## 📁 Estructura del repositorio
 
-* **`/apuntes`**: Notas teóricas, resúmenes de fórmulas y conceptos clave organizados por clase.
-* **`/ejercicios_tareas`**: Prácticas resueltas, análisis de probabilidades y entregas del diplomado.
+* **`/01_probabilidad`**: Notas teóricas, resúmenes de fórmulas y conceptos clave sobre el tema de probabilidad.
+* **`/02_variables_aleatorias`**: Notas teóricas, fórmulas, ejemplos y conceptos clave sobre el tema de variables aleatorias.
+* **`/03_estadistica`**: Notas teóricas, ejemplos y conceptos clave sobre el tema de estadistica.
+* **`/ejercicios_tareas`**: Ejercicios resueltos, análisis de probabilidades y entregas del diplomado.
 
 ## 🛠️ Herramientas utilizadas
 
